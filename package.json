@@ -51,7 +51,7 @@
         "glob": "^13.0.7",
         "jiti": "^2.7.0",
         "replace-in-file": "^8.4.0",
-        "tinyexec": "^1.4.0"
+        "tinyexec": "^1.5.1"
     },
     "devDependencies": {
         "@antfu/eslint-config": "^6.7.3",
@@ -61,7 +61,7 @@
         "lint-staged": "^16.4.0",
         "picocolors": "^1.1.1",
         "simple-git-hooks": "^2.14.0",
-        "tsdown": "^0.23.7",
+        "tsdown": "^0.23.8",
         "tsx": "^4.23.15",
         "typescript": "^5.9.3"
     },
