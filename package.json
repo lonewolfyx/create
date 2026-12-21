@@ -48,10 +48,10 @@
         "defu": "^6.1.7",
         "find-up": "^8.0.0",
         "giget": "^3.3.2",
-        "glob": "^15.0.3",
+        "glob": "^15.0.9",
         "jiti": "^2.7.0",
         "replace-in-file": "^8.4.0",
-        "tinyexec": "^1.5.1"
+        "tinyexec": "^1.6.0"
     },
     "devDependencies": {
         "@antfu/eslint-config": "^6.7.3",
@@ -61,7 +61,7 @@
         "lint-staged": "^16.4.0",
         "picocolors": "^1.1.1",
         "simple-git-hooks": "^2.14.0",
-        "tsdown": "^0.23.10",
+        "tsdown": "^0.23.11",
         "tsx": "^4.23.16",
         "typescript": "^5.9.3"
     },
